@@ -13,11 +13,17 @@ dependencies = [
     "requests>=2.32.0",
 ]
 
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+    "pytest-mock>=3.14.0",
+]
+
 [project.scripts]
 powerbi-mcp = "powerbi_mcp.__main__:main"
 
 [tool.hatch.build.targets.wheel]
 packages = ["src/powerbi_mcp"]
 
-[tool.hatch.metadata]
-allow-direct-references = true
+[tool.pytest.ini_options]
+testpaths = ["tests"]

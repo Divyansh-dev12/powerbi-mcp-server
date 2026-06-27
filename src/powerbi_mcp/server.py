@@ -38,7 +38,7 @@ def list_datasets(workspace_id: str | None = None) -> list[dict]:
 @mcp.tool()
 def execute_dax_query(dataset_id: str, dax_query: str, workspace_id: str | None = None) -> dict:
     """
-    Execute a DAX query against a Power BI dataset and return the results.
+    Execute a DAX query against a Power BI dataset and return results.
 
     Args:
         dataset_id: The dataset ID to query.

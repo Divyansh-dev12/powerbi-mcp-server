@@ -1,4 +1,9 @@
 from .server import mcp
 
-if __name__ == "__main__":
+
+def main():
     mcp.run()
+
+
+if __name__ == "__main__":
+    main()
